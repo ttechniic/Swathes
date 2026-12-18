@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "swathes",
+	"version": "${version}",
+	"name": "Swathes",
+	"description": "Various things I think would be cool or interesting",
+	"authors": [
+		"TTECHNIIC"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/swathes/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"ttechniic.swathes.Swathes"
+		],
+		"client": [
+			"ttechniic.swathes.client.SwathesClient"
+		],
+		"fabric-datagen": [
+			"ttechniic.swathes.client.SwathesDataGenerator"
+		]
+	},
+	"mixins": [
+		"swathes.mixins.json",
+		{
+			"config": "swathes.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
